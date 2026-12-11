@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160d12">
+    <title>Our Love Museum | Ahmed &amp; Victoria Rojas Rios</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-hearts" id="backgroundHearts" aria-hidden="true"></div>
+
+    <header class="navbar">
+        <a class="logo" href="#home" data-i18n="brand">Our Love Museum <span>♡</span></a>
+        <div class="nav-controls">
+            <label class="sr-only" for="languageSelect" data-i18n="languageLabel">Choose language</label>
+            <select id="languageSelect" aria-label="Choose language">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="ar">العربية</option>
+            </select>
+            <button id="musicButton" class="music-button" type="button" aria-pressed="false" data-i18n="musicOff">♫ Music: off</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-labelledby="heroTitle">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <p class="eyebrow" data-i18n="heroEyebrow">A LITTLE WORLD MADE FOR YOU</p>
+            <h1 id="heroTitle"><span data-i18n="heroTitle">Our Story,</span><em data-i18n="heroEmphasis">Our Memories</em></h1>
+            <p class="hero-description" data-i18n="heroDescription">Every picture has a story. Every memory has you.</p>
+
+            <div class="entrance" id="entrance" aria-label="An illustrated museum entrance" data-i18n-aria-label="entranceLabel">
+                <div class="entrance-lights" aria-hidden="true"></div>
+                <div class="marble-column column-left" aria-hidden="true"></div>
+                <div class="marble-column column-right" aria-hidden="true"></div>
+                <div class="door-frame">
+                    <div class="gallery-hall" aria-hidden="true">
+                        <span class="hall-art hall-art-left"></span>
+                        <span class="hall-art hall-art-right"></span>
+                        <span class="hall-window"></span>
+                        <span class="hall-floor"></span>
+                    </div>
+                    <div class="door door-left"><span class="door-panel"></span><span class="door-handle"></span></div>
+                    <div class="door door-right"><span class="door-panel"></span><span class="door-handle"></span></div>
+                    <div class="doorway-glow"></div>
+                    <div class="couple walkers" aria-hidden="true">
+                        <svg class="walking-couple" viewBox="0 0 300 200">
+                            <defs>
+                                <linearGradient id="entry-jacket" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#80505a"/>
+                                    <stop offset=".55" stop-color="#54313d"/>
+                                    <stop offset="1" stop-color="#30232c"/>
+                                </linearGradient>
+                                <linearGradient id="entry-dress" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#cf7b83"/>
+                                    <stop offset=".55" stop-color="#984e5b"/>
+                                    <stop offset="1" stop-color="#6c3746"/>
+                                </linearGradient>
+                                <linearGradient id="entry-skin" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#f0bd98"/>
+                                    <stop offset="1" stop-color="#b97860"/>
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="151" cy="184" rx="66" ry="8" fill="#120b10" opacity=".38"/>
+                            <g class="walker-leg leg-ahmed-back">
+                                <path d="M94 139 87 174" fill="none" stroke="#282631" stroke-width="10" stroke-linecap="round"/>
+                                <path d="M84 176q8-5 17 1l2 5H81z" fill="#1e1b23"/>
+                            </g>
+                            <g class="walker-leg leg-ahmed-front">
+                                <path d="m109 139 7 35" fill="none" stroke="#292630" stroke-width="10" stroke-linecap="round"/>
+                                <path d="M111 176q9-4 17 2v4h-18z" fill="#1e1b23"/>
+                            </g>
+                            <g class="walker-leg leg-victoria-back">
+                                <path d="m176 142-5 32" fill="none" stroke="#d3a18a" stroke-width="7" stroke-linecap="round"/>
+                                <path d="M167 174q8-4 15 2l-1 5h-16z" fill="#463036"/>
+                            </g>
+                            <g class="walker-leg leg-victoria-front">
+                                <path d="m190 142 6 32" fill="none" stroke="#d3a18a" stroke-width="7" stroke-linecap="round"/>
+                                <path d="M192 175q9-4 15 2v4h-16z" fill="#463036"/>
+                            </g>
+                            <g class="walker-ahmed">
+                                <path d="M87 61q17-12 34 0l11 42-11 7-2 37H85l4-37-12-8z" fill="url(#entry-jacket)"/>
+                                <path d="m97 58 8 15 9-15-8-4z" fill="#f3e7d7"/>
+                                <path d="m104 72 5 4-3 21-5-21z" fill="#bd986a"/>
+                                <path class="walk-arm" d="M88 65Q77 76 82 92" fill="none" stroke="#c58e73" stroke-width="8" stroke-linecap="round"/>
+                                <path class="walk-arm hand-hold" d="M119 66q15 4 25 16" fill="none" stroke="#c58e73" stroke-width="8" stroke-linecap="round"/>
+                                <path d="M92 37q-2-22 15-24 19 1 19 22l-5 8q-5-16-16-17-7 9-18 10z" fill="#272027"/>
+                                <ellipse cx="106" cy="39" rx="13" ry="17" fill="url(#entry-skin)"/>
+                                <path d="M94 34q5-17 20-12" fill="none" stroke="#272027" stroke-width="6" stroke-linecap="round"/>
+                            </g>
+                            <g class="walker-victoria">
+                                <path d="M169 62q14-12 29 0l8 35 12 53h-61l10-53z" fill="url(#entry-dress)"/>
+                                <path d="m169 68-11 10 4 21" fill="none" stroke="#d9a084" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path class="walk-arm hand-hold" d="M196 68q-19-1-52 14" fill="none" stroke="#d9a084" stroke-width="8" stroke-linecap="round"/>
+                                <path d="M172 38q-3-22 14-24 20 1 19 24l-3 48-10 12-1-57-10-4-10 48-8-8z" fill="#272027"/>
+                                <ellipse cx="184" cy="39" rx="13" ry="17" fill="url(#entry-skin)"/>
+                                <path d="M171 34q5-18 20-12" fill="none" stroke="#272027" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M178 41h2m10 0h2" stroke="#51352e" stroke-width="2.2" stroke-linecap="round"/>
+                            </g>
+                            <path d="M145 81q4-3 8 0" fill="none" stroke="#d9a084" stroke-width="7" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="entrance-steps" aria-hidden="true"></div>
+                <div class="character-labels"><span>Ahmed</span><span>Victoria Rojas Rios</span></div>
+            </div>
+
+            <p class="hero-caption" data-i18n="entranceCaption">Two hearts, one little museum. Come in together.</p>
+            <button class="main-button" id="enterMuseum" type="button" data-i18n="enter">Open the doors ♡</button>
+            <p class="dedication" data-i18n="dedication">Made with love by Ahmed for Victoria Rojas Rios</p>
+            <a class="skip-link" href="#museum" data-i18n="skipEntrance">Skip to the memories</a>
+        </section>
+
+        <div id="museum" class="museum hidden">
+            <section class="welcome section-shell">
+                <p class="eyebrow" data-i18n="welcomeEyebrow">OUR LITTLE UNIVERSE</p>
+                <h2 data-i18n="welcomeTitle">Seven rooms, a thousand little feelings</h2>
+                <p data-i18n="welcomeDescription">Walk through each memory together. The last room holds a little surprise.</p>
+                <nav class="room-nav" aria-label="Memory rooms" data-i18n-aria-label="memoryNav">
+                    <a href="#room-1">01</a><a href="#room-2">02</a><a href="#room-3">03</a>
+                    <a href="#room-4">04</a><a href="#room-5">05</a><a href="#room-6">06</a><a href="#room-7">07</a>
+                    <a href="#letterRoom" aria-label="Love letter" data-i18n-aria-label="letterLink">♡</a>
+                </nav>
+            </section>
+
+            <section class="memory-room section-shell" id="room-1" data-room="1">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber1">ROOM 01 · OUR ADVENTURE</p>
+                    <h2 data-i18n="roomTitle1">A day beneath the pyramids</h2>
+                    <p data-i18n="roomText1">A big sky, ancient wonders, and my favorite person right by my side.</p>
+                    <span class="room-name">Ahmed <span aria-hidden="true">+</span> Victoria Rojas Rios</span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-01.jpg" data-alt="Ahmed and Victoria Rojas Rios together by the pyramids">
+                    <img src="assets/images/memory-01.jpg" alt="Ahmed and Victoria Rojas Rios together by the pyramids" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell room-reverse" id="room-2" data-room="2">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber2">ROOM 02 · HER BRAVE SIDE</p>
+                    <h2 data-i18n="roomTitle2">Queen of the desert</h2>
+                    <p data-i18n="roomText2">You made the whole desert feel like our own little kingdom.</p>
+                    <span class="room-name">Victoria Rojas Rios <span aria-hidden="true">♡</span></span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-02.webp" data-alt="Victoria Rojas Rios enjoying the desert near the pyramids">
+                    <img src="assets/images/memory-02.webp" alt="Victoria Rojas Rios enjoying the desert near the pyramids" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell" id="room-3" data-room="3">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber3">ROOM 03 · A LITTLE ART</p>
+                    <h2 data-i18n="roomTitle3">Your art-gallery moment</h2>
+                    <p data-i18n="roomText3">Every masterpiece had competition: you, standing there and making the room brighter.</p>
+                    <span class="room-name" data-i18n="roomName3">My favorite work of art <span aria-hidden="true">♡</span></span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-03.webp" data-alt="Victoria Rojas Rios looking at a painting in a gallery">
+                    <img src="assets/images/memory-03.webp" alt="Victoria Rojas Rios looking at a painting in a gallery" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell room-reverse" id="room-4" data-room="4">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber4">ROOM 04 · SIDE BY SIDE</p>
+                    <h2 data-i18n="roomTitle4">A museum, and us</h2>
+                    <p data-i18n="roomText4">A quick photo from a day of wandering, looking at art, and making another memory.</p>
+                    <span class="room-name">Ahmed <span aria-hidden="true">+</span> Victoria Rojas Rios</span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-04.jpg" data-alt="Ahmed and Victoria Rojas Rios taking a photo together in an art museum">
+                    <img src="assets/images/memory-04.jpg" alt="Ahmed and Victoria Rojas Rios taking a photo together in an art museum" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell" id="room-5" data-room="5">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber5">ROOM 05 · THE LITTLE THINGS</p>
+                    <h2 data-i18n="roomTitle5">Ordinary days, extraordinary you</h2>
+                    <p data-i18n="roomText5">The simple moments together are the ones I want to keep forever.</p>
+                    <span class="room-name" data-i18n="roomName5">Our kind of perfect <span aria-hidden="true">♡</span></span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-05.webp" data-alt="Ahmed and Victoria Rojas Rios sharing a playful everyday moment">
+                    <img src="assets/images/memory-05.webp" alt="Ahmed and Victoria Rojas Rios sharing a playful everyday moment" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell room-reverse" id="room-6" data-room="6">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber6">ROOM 06 · YOUR SMILE</p>
+                    <h2 data-i18n="roomTitle6">A moment just for you</h2>
+                    <p data-i18n="roomText6">Even in the middle of an ordinary day, you make everything feel special.</p>
+                    <span class="room-name" data-i18n="roomName6">Always my person <span aria-hidden="true">♡</span></span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-06.jpg" data-alt="Victoria Rojas Rios smiling during a meal">
+                    <img src="assets/images/memory-06.jpg" alt="Victoria Rojas Rios smiling during a meal" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="memory-room section-shell" id="room-7" data-room="7">
+                <div class="room-copy">
+                    <p class="room-number" data-i18n="roomNumber7">ROOM 07 · A DREAM FOR TOMORROW</p>
+                    <h2 data-i18n="roomTitle7">All the days still waiting for us</h2>
+                    <p data-i18n="roomText7">A little imagined glimpse of the warmth, laughter, and life I hope we keep building together.</p>
+                    <span class="room-name" data-i18n="roomName7">Our future, one day at a time <span aria-hidden="true">♡</span></span>
+                </div>
+                <button class="memory-frame" type="button" data-photo="assets/images/memory-07.webp" data-alt="An imagined family portrait representing Ahmed and Victoria Rojas Rios's hopes for the future">
+                    <img src="assets/images/memory-07.webp" alt="An imagined family portrait representing Ahmed and Victoria Rojas Rios's hopes for the future" loading="lazy">
+                    <span class="frame-hint" data-i18n="photoHint">Click to see this memory</span>
+                </button>
+            </section>
+
+            <section class="letter-room section-shell" id="letterRoom">
+                <p class="eyebrow" data-i18n="letterEyebrow">A SECRET ROOM, JUST FOR YOU</p>
+                <h2 data-i18n="letterRoomTitle">One last thing from my heart</h2>
+                <p class="letter-invite" data-i18n="letterInvite">Victoria Rojas Rios, tap the envelope to open your letter.</p>
+                <button id="envelopeButton" class="envelope-button" type="button" aria-expanded="false" aria-controls="loveLetter">
+                    <span class="envelope-icon" aria-hidden="true">💌</span>
+                    <span data-i18n="openLetter">Open your letter</span>
+                </button>
+                <article class="letter-paper" id="loveLetter" hidden>
+                    <p class="letter-to" data-i18n="letterGreeting">My beautiful Victoria Rojas Rios,</p>
+                    <p data-i18n="letterParagraph1">I wish I could be beside you right now, holding your hand and looking into your eyes.</p>
+                    <p data-i18n="letterParagraph2">I made this little museum because our memories deserve a special place. Every photograph reminds me of a moment I wish I could live again.</p>
+                    <p data-i18n="letterParagraph3">You make my life more beautiful. I love your smile, your personality, your little habits, and all the things that make you uniquely you.</p>
+                    <p data-i18n="letterParagraph4">I don't promise to be perfect. I promise to keep learning how to love you better, and to treasure every little adventure we share.</p>
+                    <p data-i18n="letterParagraph5">I love you, Victoria Rojas Rios. My heart is always close to yours.</p>
+                    <p class="letter-signoff" data-i18n="letterSignoff">Forever yours,<br>Ahmed ❤️</p>
+                </article>
+            </section>
+
+            <section class="final-room section-shell" id="finalRoom">
+                <p class="eyebrow" data-i18n="finalEyebrow">THE LAST LITTLE ROOM</p>
+                <h2 data-i18n="finalTitle">Our story is still unfolding</h2>
+                <p class="final-description" data-i18n="finalDescription">You have seen all our memories. There's one more thing waiting for you.</p>
+                <p class="final-progress" id="finalProgress" data-i18n="finalProgress">Visit all seven memory rooms and open your letter to unlock the surprise.</p>
+                <div class="surprise hidden" id="surprise" aria-live="polite">
+                    <div class="hug-scene" aria-hidden="true">
+                        <svg class="hug-couple" viewBox="0 0 300 205">
+                            <defs>
+                                <linearGradient id="hug-jacket" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#80505a"/>
+                                    <stop offset=".55" stop-color="#56313d"/>
+                                    <stop offset="1" stop-color="#30232c"/>
+                                </linearGradient>
+                                <linearGradient id="hug-dress" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#d4818d"/>
+                                    <stop offset=".55" stop-color="#a34f62"/>
+                                    <stop offset="1" stop-color="#703747"/>
+                                </linearGradient>
+                                <linearGradient id="hug-skin" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#f0bd98"/>
+                                    <stop offset="1" stop-color="#bd8066"/>
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="150" cy="190" rx="73" ry="8" fill="#120b10" opacity=".32"/>
+                            <path d="m104 148-5 33m31-33 6 33m34-33-4 33m29-33 6 33" fill="none" stroke="#302833" stroke-width="11" stroke-linecap="round"/>
+                            <path d="M92 183q10-6 18 2v4H89zm43 0q8-5 16 2v4h-17zm23 0q9-5 16 2v4h-18zm43 0q8-5 16 2v4h-18z" fill="#211921"/>
+                            <path d="M92 75q22-18 47 0l10 53-12 22H89l-9-24z" fill="url(#hug-jacket)"/>
+                            <path d="M163 74q23-18 47 0l11 51-10 25h-51l-8-25z" fill="url(#hug-dress)"/>
+                            <path class="hug-arm arm-ahmed" d="M132 80q17-20 38-9 17 10 29 2" fill="none" stroke="url(#hug-skin)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path class="hug-arm arm-victoria" d="M168 82q-14-19-33-10-18 11-32 1" fill="none" stroke="url(#hug-skin)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="199" cy="73" r="5" fill="#d89c7e"/>
+                            <circle cx="103" cy="73" r="5" fill="#e1a58a"/>
+                            <path d="M106 47q-1-21 17-22 20 1 20 24l-4 19-9-13-25 9z" fill="#282027"/>
+                            <ellipse cx="122" cy="48" rx="14" ry="18" fill="url(#hug-skin)"/>
+                            <path d="M108 43q5-18 20-13" fill="none" stroke="#282027" stroke-width="7" stroke-linecap="round"/>
+                            <path d="M166 47q-1-22 18-23 20 2 20 25l-2 22-10-12-24 4z" fill="#282027"/>
+                            <ellipse cx="182" cy="48" rx="14" ry="18" fill="url(#hug-skin)"/>
+                            <path d="M168 43q5-18 20-13" fill="none" stroke="#282027" stroke-width="7" stroke-linecap="round"/>
+                            <path d="M117 49h2m8 0h2m48 0h2m8 0h2" stroke="#573a34" stroke-width="2" stroke-linecap="round"/>
+                            <path class="embrace-heart" d="M151 62c-4-7-15-2-9 5l9 9 9-9c6-7-5-12-9-5z" fill="#f0b5aa"/>
+                        </svg>
+                        <span class="hug-heart">♡</span>
+                    </div>
+                    <h3 data-i18n="surpriseTitle">And after every adventure, I still choose you.</h3>
+                    <p data-i18n="surpriseMessage">Come here, Victoria Rojas Rios. Your favorite person owes you the biggest hug.</p>
+                    <div class="surprise-confetti" aria-hidden="true"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+        <button id="closeLightbox" class="lightbox-close" type="button" aria-label="Close photo">×</button>
+        <img id="lightboxImage" src="" alt="">
+    </div>
+
+    <footer><span data-i18n="footer">Made with ♡ for Victoria Rojas Rios</span> <span aria-hidden="true">|</span> Ahmed &amp; Victoria Rojas Rios</footer>
+    <script src="script.js"></script>
+</body>
+</html>
